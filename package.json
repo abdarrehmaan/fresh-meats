@@ -1,0 +1,11 @@
+{
+  "name": "antigravity-meats",
+  "version": "1.0.0",
+  "description": "Premium E-commerce Website for Antigravity Meats",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y browser-sync start --server --files \"*.html, css/*.css, js/*.js\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

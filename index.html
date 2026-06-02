@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigravity Meats | Fresh Premium Mutton, Chicken, Seafood & Steaks</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Order 100% fresh, hygienic, farm-to-home mutton, chicken, fish, seafood and premium cuts from Antigravity Meats. Same-day cold chain delivery in 90 mins.">
+  <meta name="keywords" content="meat delivery online, buy fresh mutton, order chicken online, organic chicken breast, Norwegian salmon online, Wagyu steak delivery, fresh fish Delhi">
+  <meta name="author" content="Antigravity Meats">
+  
+  <!-- OpenGraph Social Tags -->
+  <meta property="og:title" content="Antigravity Meats | Premium Meat Delivery Shop">
+  <meta property="og:description" content="Taste the luxury of fresh, expert-carved meats delivered within 90 minutes. Triple-washed, cold chain processed.">
+  <meta property="og:image" content="assets/images/hero_meats.png">
+  <meta property="og:type" content="website">
+  
+  <!-- FontAwesome Icons & CSS Links -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- --- TOP PROMOTION BANNER --- -->
+  <div class="nav-banner">
+    <span>✨ GRAND LAUNCH PREMIERE: Use code <strong class="text-gold">MEATGOLD20</strong> for 20% flat discount on premium selection!</span>
+    <a href="#shop" onclick="App.navigate('shop')">Order Now</a>
+  </div>
+
+  <!-- --- MAIN HEADER FRAME --- -->
+  <header>
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="logo">
+        <div class="logo-icon">A</div>
+        <span class="logo-text">Antigravity Meats</span>
+      </a>
+
+      <!-- Navigation links -->
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#shop" class="nav-link">Shop Catalog</a>
+        <a href="#about-us" class="nav-link">Our Story</a>
+        <a href="#blog-recipes" class="nav-link">Recipes</a>
+        <a href="#faqs" class="nav-link">FAQs</a>
+        <a href="#contact-us" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Action items -->
+      <div class="nav-actions">
+        <!-- Order Tracking Shortcut -->
+        <button class="btn-outline-gold" id="btn-nav-tracking" style="padding: 8px 16px; font-size:11px; height: 38px;">
+          <i class="fas fa-shipping-fast" style="margin-right:6px;"></i> Track Order
+        </button>
+
+        <!-- Wishlist Icon -->
+        <button class="nav-btn" id="btn-nav-wishlist" onclick="App.navigate('shop')">
+          <i class="far fa-heart"></i>
+          <span class="badge-count wishlist-count-badge">0</span>
+        </button>
+
+        <!-- Cart trigger -->
+        <button class="nav-btn" id="btn-nav-cart">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge-count cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- MAIN VIEWS VIEWPANEL --- -->
+  <main>
+    
+    <!-- ==================== VIEW 1: HOME ==================== -->
+    <section id="home" class="view-section active-view">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tag">Savor The Luxury of Freshness</span>
+            <h1 class="hero-title">Fresh Premium Meats Delivered to Your Doorstep</h1>
+            <p class="hero-subtitle">Experience 100% farm-fresh, expert-butchered mutton, organic chicken, and cold-chain salmon fillets. Sourced hygienically, carved beautifully, and delivered in same-day 90-minute express batches.</p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn-premium" onclick="App.navigate('shop')">Shop Gourmet Cuts</a>
+              <a href="#shop/premium-cuts" class="btn-outline-gold" onclick="App.navigate('shop', {categoryFilter: 'premium-cuts'})">View Premium Stock</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured categories cards -->
+      <div class="section-padding">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Exquisite Selection</span>
+            <h2 class="section-title">Explore Categories</h2>
+          </div>
+          
+          <div class="category-grid">
+            <div class="category-card" onclick="window.location.hash = 'shop/mutton';">
+              <div class="category-icon"><i class="fas fa-drumstick-bite"></i></div>
+              <h3 class="category-name">Fresh Mutton</h3>
+              <span class="category-count">Tender Ribs & Curry cuts</span>
+            </div>
+            <div class="category-card" onclick="window.location.hash = 'shop/chicken';">
+              <div class="category-icon"><i class="fas fa-feather"></i></div>
+              <h3 class="category-name">Chicken</h3>
+              <span class="category-count">Lean Boneless Breast</span>
+            </div>
+            <div class="category-card" onclick="window.location.hash = 'shop/fish';">
+              <div class="category-icon"><i class="fas fa-fish"></i></div>
+              <h3 class="category-name">Fresh Fish</h3>
+              <span class="category-count">Norwegian Salmon</span>
+            </div>
+            <div class="category-card" onclick="window.location.hash = 'shop/seafood';">
+              <div class="category-icon"><i class="fas fa-shrimp"></i></div>
+              <h3 class="category-name">Seafood</h3>
+              <span class="category-count">Tiger Prawns & Crabs</span>
+            </div>
+            <div class="category-card" onclick="window.location.hash = 'shop/ready-to-cook';">
+              <div class="category-icon"><i class="fas fa-hamburger"></i></div>
+              <h3 class="category-name">Ready-to-Cook</h3>
+              <span class="category-count">Marinated Kebabs & Wings</span>
+            </div>
+            <div class="category-card" onclick="window.location.hash = 'shop/premium-cuts';">
+              <div class="category-icon"><i class="fas fa-fire-burner"></i></div>
+              <h3 class="category-name">Premium Cuts</h3>
+              <span class="category-count">A5 Wagyu & Dry-Aged</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Us list -->
+      <div class="section-padding why-choose">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Luxury Standards</span>
+            <h2 class="section-title">Why Choose Antigravity Meats</h2>
+          </div>
+          
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-award"></i></div>
+              <h3>100% Fresh Products</h3>
+              <p>Sourced daily from organic, pasture-raised farms. Never frozen, completely pasture fresh.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-utensils"></i></div>
+              <h3>Expert Butchering</h3>
+              <p>Artisan precision trimming, fat-removal, and carving by master butchers.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-shield-virus"></i></div>
+              <h3>Hygienic Processing</h3>
+              <p>Processed in zero-contamination sterile labs using UV sanitisation techniques.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-temperature-low"></i></div>
+              <h3>Cold Chain Delivery</h3>
+              <p>Transported continuously under active 0-4°C refrigeration to maintain optimal cell structure.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-bolt"></i></div>
+              <h3>Same-Day Delivery</h3>
+              <p>Delivered express to your kitchen within 90 minutes of order carving placement.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon"><i class="fas fa-check-double"></i></div>
+              <h3>Quality Guarantee</h3>
+              <p>Unhappy with the fresh quality? Get instant refunds or replacement cuts instantly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Best Sellers grid -->
+      <div class="section-padding">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Customer Favorites</span>
+            <h2 class="section-title">Today's Gourmet Best Sellers</h2>
+          </div>
+          
+          <div class="product-grid" id="best-sellers-grid">
+            <!-- Dynamic elements loaded from app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Freshness promise timeline process -->
+      <div class="section-padding why-choose">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Farm-to-Kitchen</span>
+            <h2 class="section-title">The Freshness Promise Process</h2>
+          </div>
+          
+          <div class="promise-timeline">
+            <div class="promise-step">
+              <div class="step-num">01</div>
+              <h3 class="step-title">Source</h3>
+              <p class="step-desc">Ethically sourced from partner pasture-raised certified organic farms.</p>
+            </div>
+            <div class="promise-step">
+              <div class="step-num">02</div>
+              <h3 class="step-title">Process</h3>
+              <p class="step-desc">Hygienically custom-carved and vacuum packed inside sterile cold labs.</p>
+            </div>
+            <div class="promise-step">
+              <div class="step-num">03</div>
+              <h3 class="step-title">Quality Check</h3>
+              <p class="step-desc">21 strict parameters monitored by certified veterinary experts.</p>
+            </div>
+            <div class="promise-step">
+              <div class="step-num">04</div>
+              <h3 class="step-title">Pack</h3>
+              <p class="step-desc">Sealed inside double-insulated visual thermal boxes with ice-gels.</p>
+            </div>
+            <div class="promise-step">
+              <div class="step-num">05</div>
+              <h3 class="step-title">Deliver</h3>
+              <p class="step-desc">Express delivery door-to-door under active cold chain transit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials quotes carousel -->
+      <div class="section-padding">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Royal reviews</span>
+            <h2 class="section-title">What Connoisseurs Say</h2>
+          </div>
+          
+          <div class="testimonial-container glass-card">
+            <div class="testimonial-slider" id="testimonial-slider">
+              <div class="testimonial-slide">
+                <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-quote">The dry-aged Wagyu ribeye steak was a revelation. Unparalleled tenderness, intense marbling, and processed clean. Antigravity Meats is by far the finest meat marketplace I have ever found.</p>
+                <div class="testimonial-user">Aditya Sen</div>
+                <div class="testimonial-role">Michelin Chef Connoisseur</div>
+              </div>
+              <div class="testimonial-slide">
+                <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-quote">Extremely impressed by the zero-chemical packaging and fast delivery. The Royal Mutton French Racks cooked like butter. Sourced beautifully, priced honestly. A loyal customer forever!</p>
+                <div class="testimonial-user">Meenakshi Sharma</div>
+                <div class="testimonial-role">Gourmet Food Blogger</div>
+              </div>
+              <div class="testimonial-slide">
+                <div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p class="testimonial-quote">As a high-protein athlete, I order organic chicken breasts daily. Cleanest fillets ever, zero moisture retention, delivered chilled and on time every single morning.</p>
+                <div class="testimonial-user">Rohan Malhotra</div>
+                <div class="testimonial-role">Fitness Model & Trainer</div>
+              </div>
+            </div>
+            <div class="carousel-dots" id="carousel-dots"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- App Banner Section -->
+      <div class="app-banner">
+        <div class="container app-container">
+          <div class="app-content">
+            <h2 class="app-title text-gold">Premium Carving in Your Pocket</h2>
+            <p class="app-desc">Download the Antigravity Meats App today to receive live notifications for early-morning fresh stock arrivals, track cold chain routes in real-time, and unlock VIP butler discounts.</p>
+            <div class="app-links">
+              <a href="#home" class="app-btn">
+                <i class="fab fa-apple app-btn-icon"></i>
+                <div class="app-btn-text">
+                  <span>Download on</span>
+                  <strong>App Store</strong>
+                </div>
+              </a>
+              <a href="#home" class="app-btn">
+                <i class="fab fa-google-play app-btn-icon"></i>
+                <div class="app-btn-text">
+                  <span>Get it on</span>
+                  <strong>Google Play</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="app-image-wrap">
+            <img src="assets/images/fresh_mutton.png" alt="App Mockup" class="app-mockup">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: SHOP ==================== -->
+    <section id="shop" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Artisan Butchery Catalog</h1>
+          <p>Hand-cut fresh premium meats, seafood, & ready-to-cook gourmet marinades.</p>
+        </div>
+      </div>
+      <div class="container" id="shop-catalog">
+        <!-- Loaded dynamically from app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: PRODUCT DETAIL ==================== -->
+    <section id="product-detail" class="view-section">
+      <div class="container" style="padding-top: 40px;" id="product-detail-content">
+        <!-- Loaded dynamically from app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: CART & CHECKOUT ==================== -->
+    <section id="cart-checkout" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Sani-Sealed Checkout</h1>
+          <p>Submit your address details to dispatch your customized cold-chain butchery parcel.</p>
+        </div>
+      </div>
+      <div class="container" id="checkout-container">
+        <!-- Loaded dynamically from app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: ABOUT US ==================== -->
+    <section id="about-us" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">The Artisan Legacy</h1>
+          <p>Redefining meat standards through strict hygiene, expert carving, and temperature discipline.</p>
+        </div>
+      </div>
+      <div class="container section-padding" style="max-width: 800px; line-height: 1.8;">
+        <h2 style="margin-bottom: 20px; font-size: 24px; color:var(--accent-gold);">Luxury Culinary Craftsmanship</h2>
+        <p style="margin-bottom: 25px;">Founded in 2026, **Antigravity Meats** was established to fill a massive void in high-end culinary meat sourcing. While traditional local wet shops compromised on basic bacterial standards, and standard cold storage sold stale, freezer-burnt imports, we chose a distinct path. We combined professional culinary expert butchering with surgical sterilization technology.</p>
+        
+        <blockquote style="border-left:3px solid var(--accent-red); padding-left: 20px; margin-bottom: 25px; font-style: italic; color:var(--text-secondary);">
+          "We believe that premium steak, lamb French racks, or fresh sea fish should never undergo chemical preservation or shelf-aging. The meat you receive should be cut fresh, chilled correctly, and dispatched immediately."
+        </blockquote>
+
+        <h3 style="margin-bottom: 15px; font-size: 18px; color:var(--text-primary); text-transform:uppercase;">Bio-Hygienic Carving Labs</h3>
+        <p style="margin-bottom: 25px;">Our processing centers mimic modern clinical environments. Every butcher is professionally trained, utilizes heavy-grade protective sani-wear, and carves under strict atmospheric controls below 4°C. Our state-of-the-art cold supply chains ensure that from the precise moment of carving at our facility to the moment you open the package in your kitchen, the cold line is never broken.</p>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:40px;">
+          <div class="glass-card" style="padding:20px;">
+            <i class="fas fa-ribbon text-red" style="font-size:24px; margin-bottom:12px;"></i>
+            <h4 style="margin-bottom:8px;">Veterinary Approved</h4>
+            <p style="font-size:12px;">Every animal undergoes certified veterinary health checks prior to sourcing.</p>
+          </div>
+          <div class="glass-card" style="padding:20px;">
+            <i class="fas fa-wind text-gold" style="font-size:24px; margin-bottom:12px;"></i>
+            <h4 style="margin-bottom:8px;">Sterile Packed</h4>
+            <p style="font-size:12px;">Vacuum double-sealed in food-grade visual sheets under high sterilisation zones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 6: RECIPES / BLOG ==================== -->
+    <section id="blog-recipes" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Gourmet Butchery Secrets</h1>
+          <p>Indulge in professional chef-developed recipes, marination instructions, and meat science.</p>
+        </div>
+      </div>
+      <div class="container section-padding">
+        <div class="blog-grid" id="blog-recipes-grid">
+          <!-- Loaded dynamically from products.js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 7: FAQs ==================== -->
+    <section id="faqs" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Answers From The Experts</h1>
+          <p>Learn more about our strict storage guidelines, dispatch times, and quality assurance programs.</p>
+        </div>
+      </div>
+      <div class="container section-padding">
+        <div class="faq-list">
+          <div class="faq-item faq-open">
+            <button class="faq-question-btn">
+              <span>Is your meat fresh or frozen?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                All our meats (mutton, chicken, seafood, and premium cuts) are 100% fresh, never frozen. We source and carve them daily. From harvest to doorstep delivery, the temperature is continuously maintained between 0°C and 4°C to prevent bacterial growth while avoiding cell structural damage caused by freezing.
+              </div>
+            </div>
+          </div>
+          
+          <div class="faq-item">
+            <button class="faq-question-btn">
+              <span>What does "Clean Butchery Processing" mean?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Our cutting labs are sanitized constantly and operate under certified surgical standards. Our master butchers undergo rigorous hygiene training, wear sterile sani-suits, and use UV sterilised tools. Every cut is washed with pure RO water and vacuum sealed immediately to eliminate air exposure.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn">
+              <span>Where do you source your meats from?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We partner only with certified organic pasture-raised farms that ensure high-standard vegetarian grain feed. Our livestock is antibiotic-residue-free, growth-hormone-free, and undergoes strict veterinary physical examinations to guarantee complete health and premium nutrition.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn">
+              <span>How long does delivery take?</span>
+              <i class="fas fa-plus faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We offer same-day express delivery in Delhi/NCR. Once your order is confirmed, our expert butchers carve your selection to order, pack it into insulated gel-ice bags, and dispatch it via our dedicated cold riders. You can expect your meat to arrive fresh at your door within 60 to 90 minutes.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 8: CONTACT ==================== -->
+    <section id="contact-us" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Antigravity Customer Support</h1>
+          <p>Our concierge butchery desk is here to arrange customized banquets, thick-cut steaks, and express bulk dispatches.</p>
+        </div>
+      </div>
+      
+      <div class="container section-padding">
+        <div class="contact-grid">
+          <!-- Information -->
+          <div class="contact-info">
+            <h2 style="font-size: 24px; margin-bottom: 10px;">Get In Touch</h2>
+            <p style="margin-bottom: 15px;">Whether you want custom portion sizes, A5 Wagyu fat-marbling specifications, or recurring morning deliveries, our elite concierge desk is active daily.</p>
+            
+            <div class="contact-info-card glass-card" style="padding: 20px;">
+              <i class="fas fa-phone-alt contact-info-icon"></i>
+              <div>
+                <h4 class="contact-info-title">VIP Hotline</h4>
+                <div class="contact-info-desc">+91 9473630937</div>
+              </div>
+            </div>
+
+            <div class="contact-info-card glass-card" style="padding: 20px;">
+              <i class="fas fa-envelope contact-info-icon"></i>
+              <div>
+                <h4 class="contact-info-title">General Enquiries</h4>
+                <div class="contact-info-desc">concierge@antigravitymeats.com</div>
+              </div>
+            </div>
+
+            <div class="contact-info-card glass-card" style="padding: 20px;">
+              <i class="fas fa-shield-alt contact-info-icon"></i>
+              <div>
+                <h4 class="contact-info-title">Processing Plant Head Office</h4>
+                <div class="contact-info-desc">Plot 124, Okhla Industrial Area Phase 3, New Delhi, 110020</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form glass-card" onsubmit="event.preventDefault(); alert('Concierge inquiry received! One of our Master Butchers will contact you on +91 9473630937 within 15 minutes.'); this.reset();">
+            <h2 style="font-size: 20px; margin-bottom: 20px;">Send Gourmet Inquiry</h2>
+            <div class="checkout-form-grid" style="margin-bottom: 20px;">
+              <div class="form-group">
+                <label for="con-name">Your Name</label>
+                <input type="text" id="con-name" class="form-input" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="con-phone">Phone Number</label>
+                <input type="tel" id="con-phone" class="form-input" required placeholder="9473630937" value="9473630937">
+              </div>
+              <div class="form-group col-full">
+                <label for="con-msg">Message (Specify cuts or portion size requirements)</label>
+                <textarea id="con-msg" class="form-input" rows="4" required placeholder="I would like to order a custom 2-inch thick double tomahawk ribeye..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-premium" style="width: 100%;">Submit Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 9: PRIVACY & TERMS ==================== -->
+    <section id="privacy-policy" class="view-section">
+      <div class="static-page-header"><div class="container"><h1 class="text-gold">Privacy Policy</h1></div></div>
+      <div class="container section-padding" style="max-width: 800px; color:var(--text-secondary);">
+        <p style="margin-bottom:15px;">Antigravity Meats respects your privacy. We collect client contact details and shipping addresses solely to facilitate clean and timely temperature-controlled logistics dispatch.</p>
+        <p>No billing or credit card details are stored directly on our servers, and phone details are secured to prevent unauthorized access.</p>
+      </div>
+    </section>
+
+    <section id="terms" class="view-section">
+      <div class="static-page-header"><div class="container"><h1 class="text-gold">Terms of Service</h1></div></div>
+      <div class="container section-padding" style="max-width: 800px; color:var(--text-secondary);">
+        <p style="margin-bottom:15px;">By ordering from Antigravity Meats, you agree to inspect the cold packaging seals immediately upon express delivery. Due to the highly perishable organic nature of fresh, custom-carved raw meats, return queries must be filed within 2 hours of delivery receipt.</p>
+        <p>We maintain strict 0-4°C parameters prior to handover; please store all cuts inside refrigerators immediately upon delivery receipt.</p>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 10: DELIVERY AREAS ==================== -->
+    <section id="delivery-areas" class="view-section">
+      <div class="static-page-header">
+        <div class="container">
+          <h1 class="text-gold">Delhi/NCR Coverage Network</h1>
+          <p>Delivering temperature-regulated butcher parcels to elite neighborhoods in under 90 minutes.</p>
+        </div>
+      </div>
+      <div class="container section-padding">
+        <div class="delivery-areas-grid" id="delivery-areas-grid">
+          <!-- Loaded dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>ANTIGRAVITY MEATS</h3>
+        <p>Providing pristine restaurant-quality organic mutton, chicken, fish, seafood and premium cuts carved fresh to order.</p>
+        <div class="social-links">
+          <a href="#home" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#home" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#home" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#home" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Explore Cuts</h4>
+        <ul class="footer-links">
+          <li><a href="#shop" onclick="App.navigate('shop', {categoryFilter: 'mutton'})">Pasture Lamb</a></li>
+          <li><a href="#shop" onclick="App.navigate('shop', {categoryFilter: 'chicken'})">Organic Chicken</a></li>
+          <li><a href="#shop" onclick="App.navigate('shop', {categoryFilter: 'fish'})">Norwegian Salmon</a></li>
+          <li><a href="#shop" onclick="App.navigate('shop', {categoryFilter: 'seafood'})">Tiger Prawns</a></li>
+          <li><a href="#shop" onclick="App.navigate('shop', {categoryFilter: 'premium-cuts'})">A5 Wagyu Ribeye</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="#about-us" onclick="App.navigate('about-us')">Our Artisan Legacy</a></li>
+          <li><a href="#delivery-areas" onclick="App.navigate('delivery-areas')">Delivery Coverage Map</a></li>
+          <li><a href="#faqs" onclick="App.navigate('faqs')">FAQs Accordion</a></li>
+          <li><a href="#contact-us" onclick="App.navigate('contact-us')">Concierge Booking Desk</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Weekly Newsletter</h4>
+        <p style="font-size:12px; margin-bottom:15px;">Subscribe to receive dry-aging secrets, cooking guides, and VIP promo alerts.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" class="newsletter-input" required placeholder="name@email.com">
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>© 2026 Antigravity Meats Private Limited. All Rights Reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#privacy-policy" onclick="App.navigate('privacy-policy')">Privacy Policy</a>
+        <span>|</span>
+        <a href="#terms" onclick="App.navigate('terms')">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- OVERLAY COMPONENT: SIDE CART SLIDING DRAWER --- -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">Butcher Basket <span id="cart-drawer-count" class="text-gold">(0)</span></h3>
+      <button class="btn-close-drawer" id="btn-close-drawer"><i class="fas fa-times"></i></button>
+    </div>
+    
+    <!-- Items list viewport -->
+    <div class="cart-drawer-items" id="cart-drawer-list">
+      <!-- Dynamically rendered -->
+    </div>
+    
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal Amount</span>
+        <span class="text-gold" id="cart-drawer-subtotal">₹0</span>
+      </div>
+      <div class="cart-drawer-cta-wrap">
+        <button class="btn-outline-gold" onclick="App.closeCartDrawer(); App.navigate('shop');" style="padding: 12px 0; font-size:11px;">Add More Cuts</button>
+        <button class="btn-premium" id="btn-cart-drawer-checkout" style="padding: 12px 0; font-size:11px;">Submit Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- --- OVERLAY COMPONENT: FLOATING WHATSAPP ORDER CHAT --- -->
+  <button class="whatsapp-float" id="whatsapp-float-btn">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">WhatsApp Order Desk</span>
+  </button>
+
+  <!-- --- OVERLAY COMPONENT: LIVE CHAT HELPER BOT --- -->
+  <div class="chat-widget-wrap">
+    <button class="chat-trigger" id="chat-trigger"><i class="fas fa-comments"></i></button>
+    
+    <div class="chat-panel" id="chat-panel">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-status-dot"></div>
+          <div>
+            <div class="chat-header-title">Antigravity Butler</div>
+            <div class="chat-header-subtitle">Active Online Sourcing</div>
+          </div>
+        </div>
+        <button class="btn-close-chat" id="btn-close-chat"><i class="fas fa-times"></i></button>
+      </div>
+      
+      <div class="chat-body" id="chat-body">
+        <div class="chat-msg msg-bot">
+          Hello! Welcome to the premium sanctuary of Antigravity Meats. I am your concierge butler bot. How may I assist you with choosing or cooking fresh gourmet cuts today?
+        </div>
+      </div>
+      
+      <div class="chat-footer">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Ask about freshness, delivery, coupon codes...">
+        <button class="btn-send-chat" id="btn-send-chat"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- OVERLAY COMPONENT: FULLSCREEN DYNAMIC DENSE MODAL --- -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Tracking Delivery Status</h3>
+        <button class="btn-close-modal" id="btn-close-modal"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <!-- Loaded dynamically during order tracking simulation inside app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- --- CORE JS MODULES IMPORT --- -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
